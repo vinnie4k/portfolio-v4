@@ -51,8 +51,8 @@ importers:
         specifier: ^0.45.2
         version: 0.45.2(@neondatabase/serverless@1.1.0)(@opentelemetry/api@1.9.1)
       eqqo-react:
-        specifier: ^0.1.0
-        version: 0.1.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        specifier: ^0.2.0
+        version: 0.2.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       framer-motion:
         specifier: ^12.23.24
         version: 12.40.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
@@ -2211,8 +2211,8 @@ packages:
     resolution: {integrity: sha512-zwfzJecQ/Uej6tusMqwAqU/6KL2XaB2VZ2Jg54Je6ahNBGNH6Ek6g3jjNCF0fG9EWQKGZNddNjU5F1ZQn/sBnA==}
     engines: {node: '>=20.19.0'}
 
-  eqqo-react@0.1.0:
-    resolution: {integrity: sha512-66cbt32KoM8xFe/INCdGvT47FoI3yUXXgRW1QoDN5UzcT6eD/nLity4iaIZ31FRf8AqjfI/lD4Wtd7JQpuVkvw==}
+  eqqo-react@0.2.0:
+    resolution: {integrity: sha512-EFOrhyXm3rvVnRhL1hWY2CLvLmmRuPtXDsyB+s1yWkM0/9Bm+ai4yUHY3eYAhgUlAX80y7FEvt/8To9OAE+n4Q==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -4844,7 +4844,7 @@ snapshots:
 
   entities@8.0.0: {}
 
-  eqqo-react@0.1.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  eqqo-react@0.2.0(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
